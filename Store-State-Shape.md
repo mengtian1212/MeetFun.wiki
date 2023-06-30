@@ -1,3 +1,4 @@
+```javascript
 store = {
   session: {},
   groups: {
@@ -45,3 +46,4 @@ store = {
     },
   },
 };
+```
